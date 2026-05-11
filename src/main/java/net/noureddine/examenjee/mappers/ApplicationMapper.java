@@ -5,6 +5,7 @@ import net.noureddine.examenjee.entities.*;
 import org.springframework.beans.BeanUtils;
 import org.springframework.stereotype.Service;
 
+
 @Service
 public class ApplicationMapper {
 
@@ -34,10 +35,16 @@ public class ApplicationMapper {
         return entity;
     }
 
-    // ================= CONTRAT AUTOMOBILE =================
+    // =========================================================
+    // =============== CONTRAT AUTOMOBILE =======================
+    // =========================================================
     public ContratAutomobileDTO fromContratAuto(ContratAutomobile entity) {
         ContratAutomobileDTO dto = new ContratAutomobileDTO();
         BeanUtils.copyProperties(entity, dto);
+
+        if (entity.getStatut() != null)
+            dto.setStatut(entity.getStatut().name());
+
         return dto;
     }
 
@@ -47,10 +54,16 @@ public class ApplicationMapper {
         return entity;
     }
 
-    // ================= CONTRAT HABITATION =================
+    // =========================================================
+    // =============== CONTRAT HABITATION ======================
+    // =========================================================
     public ContratHabitationDTO fromContratHabitation(ContratHabitation entity) {
         ContratHabitationDTO dto = new ContratHabitationDTO();
         BeanUtils.copyProperties(entity, dto);
+
+        if (entity.getStatut() != null)
+            dto.setStatut(entity.getStatut().name());
+
         return dto;
     }
 
@@ -60,10 +73,16 @@ public class ApplicationMapper {
         return entity;
     }
 
-    // ================= CONTRAT SANTE =================
+    // =========================================================
+    // =============== CONTRAT SANTE ===========================
+    // =========================================================
     public ContratSanteDTO fromContratSante(ContratSante entity) {
         ContratSanteDTO dto = new ContratSanteDTO();
         BeanUtils.copyProperties(entity, dto);
+
+        if (entity.getStatut() != null)
+            dto.setStatut(entity.getStatut().name());
+
         return dto;
     }
 

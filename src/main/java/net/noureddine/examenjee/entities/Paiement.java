@@ -17,7 +17,6 @@ public class Paiement {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Temporal(TemporalType.DATE)
     private Date datePaiement;
 
     private double montant;
