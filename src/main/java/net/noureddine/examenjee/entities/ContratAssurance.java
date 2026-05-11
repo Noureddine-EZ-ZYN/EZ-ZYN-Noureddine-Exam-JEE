@@ -20,13 +20,11 @@ public abstract class ContratAssurance {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Temporal(TemporalType.DATE)
     private Date dateSouscription;
 
     @Enumerated(EnumType.STRING)
     private StatutContrat statut;
 
-    @Temporal(TemporalType.DATE)
     private Date dateValidation;
 
     private double montantCotisation;
