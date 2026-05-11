@@ -14,7 +14,7 @@ public class ContratAssuranceDTO {
 
     private String statut;
 
-    private String typeContrat;
+    private String type;
 
     private Date dateValidation;
 

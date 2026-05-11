@@ -90,10 +90,6 @@ public class ContratAssuranceServiceImpl implements ContratAssuranceService {
         throw new RuntimeException("Type de contrat inconnu");
     }
 
-
-
-
-
     private ContratAssuranceDTO mapToDTO(ContratAssurance entity) {
 
         if (entity instanceof ContratAutomobile auto) {
